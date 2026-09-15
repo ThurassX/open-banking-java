@@ -1,0 +1,3 @@
+data:2026-07-05T14:37:06.064; tipo:deposito; valor:77.0; destino:6828544778564
+data:2026-07-05T14:39:23.927; tipo:consulta de saldo; valor:77.0
+data:2026-07-05T14:42:37.168; tipo:levantamento; valor:1.0
